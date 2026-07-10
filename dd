@@ -1,0 +1,93 @@
+<roblox!‰ÿ
+
+                META$   "       ð      ExplicitAutoJoints   trueSSTR2   \       P          CSGPHS- PBLOCK	  Ð	   WrappableINST"   !       ð       MeshPart  °        INST          ð       Model        INST          ð      Part       PROP"   !       ð       AeroMeshData €        PROP          ð       AnchoredPROPk   Ž       ð#       AttributesSerialize      	   WrapGroup2 ÿ  @2         IgnoreTransparency6 /ð?T P    @PROP          ð       AudioCanCollidePROP!          ð    
+   BackParamA~~~      PROP!          ð    
+   BackParamB~~~         PROP!           ð    
+   BackSurface €        PROP&   %       ð
+       BackSurfaceInput €        PROP#   !       ð       BottomParamA~~~      PROP#   !       ð       BottomParamB~~~         PROP#   "       ð     
+   BottomSurface €        PROP(   '       ð
+       BottomSurfaceInput          PROP_   ¢       ÿ%       CFrame  hX¸icØ¾Sh¿òçÿ¾ÞôH?£h»¾Èº]?ëç>²YX¾% 7ð‡‡‡RgËÝ]3<k1›   ‚‚‚/1?Lþf   PROP          ð     
+   CanCollide   PROP          ð       CanQueryPROP          ð       CanTouchPROP"   -       ð       Capabilities! 
+ P     PROP          ð     
+   CastShadowPROP,   8       ý       CollisionGroup    Default
+ PfaultPROP&   %       ð
+       CollisionGroupId €        PROP          ð    
+   Color3uint8WÔ¾Aä…ÿÿVPROP&   $       ð       CustomPhysicalPropertiesPROP!          ð       DefinesCapabilities   PROP          ð    
+   DoubleSided   PROP          ð       EnableFluidForcesPROP+   *       ð       FluidFidelityInternal €        PROP"           ð    
+   FrontParamA~~~      PROP"           ð    
+   FrontParamB~~~         PROP"   !       ð       FrontSurface €        PROP'   &       ð
+       FrontSurfaceInput €        PROP          ð
+       HasJointOffset   PROP          ð
+       HasSkinnedMesh   PROPB   B       ñ%    	   HistoryId   JJJ 
+
+
+%%%hhh222ËËË~~~ë ÈÈÈ¼¼¼˜˜˜PROP          ð       InertiaMigrated   PROP6   8       ó    
+   InitialSize|||]é’Z4Å¨( ~~|WËE¦óÇz P4Å (PROP"   8       ð    
+   JointOffset  P     PROP!          ð    
+   LeftParamA~~~      PROP!          ð    
+   LeftParamB~~~         PROP!           ð    
+   LeftSurface €        PROP&   %       ð
+       LeftSurfaceInput €        PROP          ð       Locked   PROP          ð       Massless   PROP          ð       Material €    PROP-   .       ñ	       MaterialVariantS
+ Pized" €        PROPT   n       ü!       MeshId   rbxassetid://118764666249621  ï89132774277732?  Ð4571362911271PROP$   1       ÿ
+       Name   MeshPart  PhPartPROP(   '       ð       PhysicalConfigData €     PROP!           ð    
+   PhysicsData €        PROP%   ;       ð    
+   PivotOffset  P     PROP!           ð    
+   Reflectance €        PROP$   #       ð       RenderFidelity €        PROP"           ð    
+   RightParamA~~~      PROP"           ð    
+   RightParamB~~~         PROP"   !       ð       RightSurface €        PROP'   &       ð
+       RightSurfaceInput €        PROP"   !       ð       RootPriority €        PROP"   8       ð    
+   RotVelocity  P     PROP0   .       ð     
+   SourceAssetId ð  Å‚Î¥ŽEÉ‹¦7s\´`æÎPROP          Ð       Tags
+ €     PROP          ð    	   TextureID €        PROP           ð    	   TopParamA~~~      PROP           ð    	   TopParamB~~~         PROP           ð    
+   TopSurface €        PROP%   $       ð	       TopSurfaceInput €        PROP#   !       ð       Transparency |  ™  ™  š PROPC   A       ð       UniqueId ð  +,-
+
+
+bbbÇÇÇ+++¯¯¯   ¯¯¯–––MMMãããRRRÎÎÎPROP;   9       ð*       UnscaledCofmiieÈÇ‘qy{x7{q4+¾¥nijg, ²
+»Ä¦FPROPB   D       ó)       UnscaledVolInertiaDiagsstnàdO·ÒFnpqn^DFf¼˜šXZ P·ÒD²PROPI   G       ð8       UnscaledVolInertiaOffDiags[_R…-sÒìàýüžLQEbb±™i•ê–[_T±P[%{PGÆPROP%   #       ð       UnscaledVolumexyvª.‹JzPìPPROP   5       ð       Velocity  P     PROP!           ð    
+   VertexCount €     BÒPPROP/   1       ó       size}}}]é’Z4Å¨( }WËE¦óÇz P4Å (PROP—   §       ð      AttributesSerialize‡        ð.nimationContexts   Detonate   C0 Gf¿ wc>ë¿²¼   €?    .½;3   ³   8  1
+  ð    ShowInEquipmentPROP          ð      Capabilities!        PROP          ð      DefinesCapabilities PROP$   "       ð   	   HistoryId J
+%h2Ë~ëëÈ¼˜PROP          ð
+   
+   LevelOfDetail    PROP'   %       ð      ModelMeshCFrame            PROP          ð
+   
+   ModelMeshData    PROP$   "       ð   
+   ModelMeshSize            PROP!          ð      ModelStreamingMode    PROP          ð
+      Name	   DetonatorPROP          ð      NeedsPivotMigration PROP          ð	   
+   PrimaryPart   PROP          ð	   
+   ScaleFactor€   PROP          ð      SlimHash    PROP           ð   
+   SourceAssetId       PROP          ð      Tags    PROP#   !       ð      UniqueId  )
+bÇ+¯ ¯–MãRÎPROPM   K       ð<      WorldPivotData Eh?[_Ø¾  ®7µb»>}íH?º ¿^X>cè>Ù²]?‡qAT ‚3P PROP          ð      AnchoredPROP"           ð      AttributesSerialize    PROP          ð
+      AudioCanCollidePROP          ð   
+   BackParamA~  PROP          ð   
+   BackParamB~   PROP          ð	   
+   BackSurface    PROP          ð      BackSurfaceInput    PROP          ð
+      BottomParamA~  PROP          ð
+      BottomParamB~   PROP          ð
+   
+   BottomSurface   PROP!          ð      BottomSurfaceInput    PROPB   @       ð1      CFrame Eh?[_Ø¾  ®7µb»>}íH?º ¿^X>cè>Ù²]?‡ÝHã ‚5z PROP          ð   
+   CanCollide PROP          ð      CanQueryPROP          ð      CanTouch PROP          ð      Capabilities!        PROP          ð   
+   CastShadowPROP$   "       ð      CollisionGroup    DefaultPROP          ð      CollisionGroupId    PROP          ð   
+   Color3uint8£¢¥PROP$   "       ð      CustomPhysicalPropertiesPROP          ð      DefinesCapabilities PROP          ð      EnableFluidForces PROP          ð	   
+   FrontParamA~  PROP          ð	   
+   FrontParamB~   PROP          ð
+      FrontSurface    PROP           ð      FrontSurfaceInput    PROP$   "       ð   	   HistoryId J
+%h2Ë~ëëÈ¼˜PROP          ð   
+   LeftParamA~  PROP          ð   
+   LeftParamB~   PROP          ð	   
+   LeftSurface    PROP          ð      LeftSurfaceInput    PROP          ð      Locked PROP          ð      MasslessPROP          ð      Material   PROP&   &       ñ	      MaterialVariantS
+ ized    PROP          ð	      Name    PrimaryPROP"   !       ð   
+   PivotOffset          PROP          ð	   
+   Reflectance    PROP          ð	   
+   RightParamA~  PROP          ð	   
+   RightParamB~   PROP          ð
+      RightSurface    PROP           ð      RightSurfaceInput    PROP          ð
+      RootPriority    PROP"           ð   
+   RotVelocity            PROP           ð   
+   SourceAssetId       PROP          ð      Tags    PROP          ð    	   TopParamA~  PROP          ð    	   TopParamB~   PROP          ð   
+   TopSurface   PROP          ð
+      TopSurfaceInput    PROP          ð
+      Transparency   PROP#   !       ð      UniqueId  *
+bÇ+¯ ¯–MãRÎPROP          ð      Velocity            PROP          ð
+   
+   formFactorRaw   PROP          ð      shape   PROP          ð
+      size}BßB}BßB}BßBPRNT   -       =   [  P    END     	       </roblox>
